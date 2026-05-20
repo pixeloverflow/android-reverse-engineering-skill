@@ -1,0 +1,32 @@
+{
+  "name": "android-reverse-engineering",
+  "version": "1.1.0",
+  "description": "Decompile Android APK/JAR/AAR with jadx, trace call flows through libraries, and document extracted APIs.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "android",
+    "reverse-engineering",
+    "apk",
+    "jadx",
+    "decompile",
+    "api-extraction"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Android Reverse Engineering",
+    "shortDescription": "Decompile Android packages and extract API endpoints.",
+    "longDescription": "Use jadx, Fernflower/Vineflower, and helper scripts to decompile APK, XAPK, JAR, and AAR files, trace Android call flows, and document HTTP APIs discovered in decompiled apps.",
+    "developerName": "Local Plugin",
+    "category": "Security",
+    "capabilities": [
+      "Shell",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Decompile this APK and summarize its structure.",
+      "Extract API endpoints from this Android app.",
+      "Trace the login flow to its network calls."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

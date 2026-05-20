@@ -1,0 +1,20 @@
+{
+  "name": "android-reverse-engineering-skill",
+  "interface": {
+    "displayName": "Android Reverse Engineering"
+  },
+  "plugins": [
+    {
+      "name": "android-reverse-engineering",
+      "source": {
+        "source": "local",
+        "path": "./plugins/android-reverse-engineering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Security"
+    }
+  ]
+}
